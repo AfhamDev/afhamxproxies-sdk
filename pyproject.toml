@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afhamxproxies"
+version = "1.0.1"
+description = "Official Python SDK for AfhamXProxies (Residential, Mobile, and Datacenter proxy routing)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+keywords = [
+  "afhamxproxies",
+  "proxy",
+  "proxies",
+  "residential-proxy",
+  "mobile-proxy",
+  "datacenter-proxy",
+  "rotating-proxy",
+  "socks5",
+  "http-proxy",
+  "web-scraping",
+  "playwright"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://afhamxproxies.xyz"
+Documentation = "https://afhamxproxies.xyz/docs"
+Repository = "https://github.com/AfhamDev/afhamxproxies-sdk"
+Issues = "https://github.com/AfhamDev/afhamxproxies-sdk/issues"
+
+[tool.setuptools]
+package-dir = {"" = "python"}
+py-modules = ["afhamxproxies"]

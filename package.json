@@ -1,0 +1,11 @@
+{
+  "name": "afhamxproxies",
+  "version": "1.0.0",
+  "description": "Node.js client and proxy URL builder for AfhamXProxies",
+  "type": "module",
+  "main": "./node/afhamxproxies.mjs",
+  "exports": {
+    ".": "./node/afhamxproxies.mjs"
+  },
+  "license": "MIT"
+}
